@@ -1,0 +1,16 @@
+{
+  "name": "daddy-coin.net - FREE $DADDY",
+  "symbol": "DADDY",
+  "description": "Get the opportunity to participate in the free distribution",
+  "image": "https://i.yapx.ru/awR8g.jpg", 
+  "external_url": "https://daddy-coin.net",
+  "seller_fee_basis_points": 500,
+  "properties": {
+    "files": [
+      { "uri": "https://i.yapx.ru/awR8g.jpg", "type": "image/png" }
+    ],
+    "creators": [
+      { "address": "DCQnfUH6mHA333mzkU22b4hMvyqcejUBociodq8bB5HF", "share": 100 }
+    ]
+  }
+}
