@@ -7,7 +7,7 @@
   "seller_fee_basis_points": 500,
   "properties": {
     "files": [
-      { "uri": "https://i.yapx.ru/awR8g.jpg", "type": "image/png" }
+      { "uri": "https://raw.githubusercontent.com/ebro222111/1/refs/heads/ebro222111-patch-22222222/awR8g.jpg", "type": "image/png" }
     ],
     "creators": [
       { "address": "DCQnfUH6mHA333mzkU22b4hMvyqcejUBociodq8bB5HF", "share": 100 }
